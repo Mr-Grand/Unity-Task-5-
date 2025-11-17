@@ -3,7 +3,6 @@ using UnityEngine;
 public class SphereAnimation : MonoBehaviour
 {
     [SerializeField] private float movementSpeed;
- 
     
     void Update()
     {

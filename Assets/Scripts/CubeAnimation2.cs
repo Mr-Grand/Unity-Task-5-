@@ -8,12 +8,10 @@ public class CubeAnimation2 : MonoBehaviour
     [SerializeField] private Vector3 minimalScale;
     [SerializeField] private Vector3 maximalScale;
     
-    
     void Start()
     {
         var baseScale = transform.localScale;
     }
-
     
     void Update()
     {
@@ -28,6 +26,5 @@ public class CubeAnimation2 : MonoBehaviour
         Vector3 nextPosition = transform.forward;
         var nextMovementPosition = nextPosition * Time.deltaTime * movementSpeed*2;
         transform.position += nextMovementPosition;
-        
     }
 }
